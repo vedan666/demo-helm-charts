@@ -1,0 +1,5 @@
+containerPort: 80
+image: nginx:latest
+svcPort: 80
+replicaCount: 4
+ingressClassName: nginx
